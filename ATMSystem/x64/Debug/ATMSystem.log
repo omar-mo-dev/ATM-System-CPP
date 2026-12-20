@@ -1,0 +1,4 @@
+﻿  ATMSystem.cpp
+F:\Projects On GitHub\ATMSystem\ATMSystem\ATMSystem.cpp(85,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+F:\Projects On GitHub\ATMSystem\ATMSystem\ATMSystem.cpp(481,1): warning C4715: 'GetQuickWithdrawAmount': not all control paths return a value
+  ATMSystem.vcxproj -> F:\Projects On GitHub\ATMSystem\x64\Debug\ATMSystem.exe
